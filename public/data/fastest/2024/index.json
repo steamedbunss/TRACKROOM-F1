@@ -1,0 +1,199 @@
+{
+  "year": 2024,
+  "generatedAt": "2026-08-09T20:21:46.712Z",
+  "raceCount": 24,
+  "races": [
+    {
+      "circuitId": "bahrain",
+      "path": "/data/fastest/2024/bahrain.json",
+      "meetingName": "Bahrain Grand Prix",
+      "dateStart": "2024-02-29T11:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "jeddah",
+      "path": "/data/fastest/2024/jeddah.json",
+      "meetingName": "Saudi Arabian Grand Prix",
+      "dateStart": "2024-03-07T13:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "australia",
+      "path": "/data/fastest/2024/australia.json",
+      "meetingName": "Australian Grand Prix",
+      "dateStart": "2024-03-22T01:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "japan",
+      "path": "/data/fastest/2024/japan.json",
+      "meetingName": "Japanese Grand Prix",
+      "dateStart": "2024-04-05T02:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "china",
+      "path": "/data/fastest/2024/china.json",
+      "meetingName": "Chinese Grand Prix",
+      "dateStart": "2024-04-19T03:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "miami",
+      "path": "/data/fastest/2024/miami.json",
+      "meetingName": "Miami Grand Prix",
+      "dateStart": "2024-05-03T16:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "imola",
+      "path": "/data/fastest/2024/imola.json",
+      "meetingName": "Emilia Romagna Grand Prix",
+      "dateStart": "2024-05-17T11:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "monaco",
+      "path": "/data/fastest/2024/monaco.json",
+      "meetingName": "Monaco Grand Prix",
+      "dateStart": "2024-05-24T11:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "canada",
+      "path": "/data/fastest/2024/canada.json",
+      "meetingName": "Canadian Grand Prix",
+      "dateStart": "2024-06-07T17:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "barcelona-catalunya",
+      "path": "/data/fastest/2024/barcelona-catalunya.json",
+      "meetingName": "Spanish Grand Prix",
+      "dateStart": "2024-06-21T11:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "austria",
+      "path": "/data/fastest/2024/austria.json",
+      "meetingName": "Austrian Grand Prix",
+      "dateStart": "2024-06-28T10:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "great-britain",
+      "path": "/data/fastest/2024/great-britain.json",
+      "meetingName": "British Grand Prix",
+      "dateStart": "2024-07-05T11:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "hungary",
+      "path": "/data/fastest/2024/hungary.json",
+      "meetingName": "Hungarian Grand Prix",
+      "dateStart": "2024-07-19T11:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "belgium",
+      "path": "/data/fastest/2024/belgium.json",
+      "meetingName": "Belgian Grand Prix",
+      "dateStart": "2024-07-26T11:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "netherlands",
+      "path": "/data/fastest/2024/netherlands.json",
+      "meetingName": "Dutch Grand Prix",
+      "dateStart": "2024-08-23T10:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "italy",
+      "path": "/data/fastest/2024/italy.json",
+      "meetingName": "Italian Grand Prix",
+      "dateStart": "2024-08-30T11:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "azerbaijan",
+      "path": "/data/fastest/2024/azerbaijan.json",
+      "meetingName": "Azerbaijan Grand Prix",
+      "dateStart": "2024-09-13T09:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "singapore",
+      "path": "/data/fastest/2024/singapore.json",
+      "meetingName": "Singapore Grand Prix",
+      "dateStart": "2024-09-20T09:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "united-states",
+      "path": "/data/fastest/2024/united-states.json",
+      "meetingName": "United States Grand Prix",
+      "dateStart": "2024-10-18T17:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "mexico",
+      "path": "/data/fastest/2024/mexico.json",
+      "meetingName": "Mexico City Grand Prix",
+      "dateStart": "2024-10-25T18:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "sao-paulo",
+      "path": "/data/fastest/2024/sao-paulo.json",
+      "meetingName": "São Paulo Grand Prix",
+      "dateStart": "2024-11-01T14:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "las-vegas",
+      "path": "/data/fastest/2024/las-vegas.json",
+      "meetingName": "Las Vegas Grand Prix",
+      "dateStart": "2024-11-22T02:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "qatar",
+      "path": "/data/fastest/2024/qatar.json",
+      "meetingName": "Qatar Grand Prix",
+      "dateStart": "2024-11-29T13:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "abu-dhabi",
+      "path": "/data/fastest/2024/abu-dhabi.json",
+      "meetingName": "Abu Dhabi Grand Prix",
+      "dateStart": "2024-12-06T09:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    }
+  ]
+}

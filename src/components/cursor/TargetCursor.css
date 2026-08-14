@@ -1,0 +1,93 @@
+/* Keep the cursor container fixed at the pointer without blocking mouse events. */
+.target-cursor {
+  --target-color: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 2200;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  opacity: 0;
+  contain: layout style;
+}
+
+/* Draw the glowing point at the exact center of the pointer container. */
+.target-cursor__dot {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 5px;
+  height: 5px;
+  margin: -2.5px 0 0 -2.5px;
+  border-radius: 50%;
+  background: var(--target-color);
+  box-shadow: 0 0 12px color-mix(in srgb, var(--target-color) 75%, transparent);
+  transition: background .2s ease, box-shadow .2s ease;
+}
+
+/* The frame changes size to surround the active interactive element. */
+.target-cursor__frame {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 34px;
+  height: 34px;
+  color: var(--target-color);
+  transform-origin: center;
+  will-change: transform, width, height;
+}
+
+/* Every corner is a small two-sided border placed inside the frame. */
+.target-cursor__corner {
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-color: currentColor;
+  border-style: solid;
+  transition: border-color .2s ease;
+  will-change: transform;
+}
+
+/* Position and offset the top-left corner for the parallax effect. */
+.target-cursor__corner--tl {
+  top: 0;
+  left: 0;
+  border-width: 2px 0 0 2px;
+  transform: translate(calc(-1px - var(--parallax-x, 0px)), calc(-1px - var(--parallax-y, 0px)));
+}
+
+/* Position and offset the top-right corner for the parallax effect. */
+.target-cursor__corner--tr {
+  top: 0;
+  right: 0;
+  border-width: 2px 2px 0 0;
+  transform: translate(calc(1px + var(--parallax-x, 0px)), calc(-1px - var(--parallax-y, 0px)));
+}
+
+/* Position and offset the bottom-right corner for the parallax effect. */
+.target-cursor__corner--br {
+  right: 0;
+  bottom: 0;
+  border-width: 0 2px 2px 0;
+  transform: translate(calc(1px + var(--parallax-x, 0px)), calc(1px + var(--parallax-y, 0px)));
+}
+
+/* Position and offset the bottom-left corner for the parallax effect. */
+.target-cursor__corner--bl {
+  bottom: 0;
+  left: 0;
+  border-width: 0 0 2px 2px;
+  transform: translate(calc(-1px - var(--parallax-x, 0px)), calc(1px + var(--parallax-y, 0px)));
+}
+
+/* Hide the browser cursor only when the custom cursor setting is active. */
+body.target-cursor-active,
+body.target-cursor-active * {
+  cursor: none !important;
+}
+
+/* Coarse pointer devices use the browser's normal touch behavior. */
+@media (pointer: coarse) {
+  .target-cursor { display: none; }
+}

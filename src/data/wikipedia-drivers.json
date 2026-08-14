@@ -1,0 +1,227 @@
+{
+  "fetchedAt": "2026-08-11T01:33:15.259Z",
+  "wikipediaRequests": 22,
+  "sleepMs": 1800,
+  "drivers": [
+    {
+      "driverId": "kimi-antonelli",
+      "teamId": "mercedes",
+      "title": "Kimi Antonelli",
+      "extract": "Andrea Kimi Antonelli is an Italian racing driver who competes in Formula One for Mercedes. Antonelli has won six Formula One Grands Prix since his debut in 2025.",
+      "url": "https://en.wikipedia.org/wiki/Kimi_Antonelli",
+      "attribution": "Wikipedia · Kimi Antonelli",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin%2C_TX_%28cropped%29.jpg/330px-Kimi_Antonelli_at_the_2025_US_Grand_Prix_in_Austin%2C_TX_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Andrea Kimi Antonelli"
+    },
+    {
+      "driverId": "george-russell",
+      "teamId": "mercedes",
+      "title": "George Russell (racing driver)",
+      "extract": "George William Russell is a British racing driver who competes in Formula One for Mercedes. Russell has won seven Formula One Grands Prix across eight seasons.",
+      "url": "https://en.wikipedia.org/wiki/George_Russell_(racing_driver)",
+      "attribution": "Wikipedia · George Russell (racing driver)",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg/330px-KingsLeonSilverstne040724_%2828_of_112%29_%2853838006028%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "George Russell (racing driver)"
+    },
+    {
+      "driverId": "lewis-hamilton",
+      "teamId": "ferrari",
+      "title": "Lewis Hamilton",
+      "extract": "Sir Lewis Carl Davidson Hamilton is a British racing driver who competes in Formula One for Ferrari. Hamilton has won a joint-record seven Formula One World Drivers' Championship titles-tied with Michael Schumacher-and holds the records for most wins (106), pole positions (104), and podium finishes (207), among others.",
+      "url": "https://en.wikipedia.org/wiki/Lewis_Hamilton",
+      "attribution": "Wikipedia · Lewis Hamilton",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg/330px-Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_%2854566928382%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Lewis Hamilton"
+    },
+    {
+      "driverId": "charles-leclerc",
+      "teamId": "ferrari",
+      "title": "Charles Leclerc",
+      "extract": "Charles Marc Hervé Perceval Leclerc is a Monégasque racing driver who competes in Formula One for Ferrari. Leclerc was runner-up in the Formula One World Drivers' Championship in 2022 with Ferrari, and has won nine Grands Prix across nine seasons.",
+      "url": "https://en.wikipedia.org/wiki/Charles_Leclerc",
+      "attribution": "Wikipedia · Charles Leclerc",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3978_by_Stepro_%28cropped2%29.jpg/330px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3978_by_Stepro_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Charles Leclerc"
+    },
+    {
+      "driverId": "lando-norris",
+      "teamId": "mclaren",
+      "title": "Lando Norris",
+      "extract": "Lando Norris is a British racing driver who competes in Formula One for McLaren. Norris won the Formula One World Drivers' Championship in 2025 with McLaren, and has won 12 Grands Prix across eight seasons.",
+      "url": "https://en.wikipedia.org/wiki/Lando_Norris",
+      "attribution": "Wikipedia · Lando Norris",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg/330px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3968_by_Stepro_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Lando Norris"
+    },
+    {
+      "driverId": "oscar-piastri",
+      "teamId": "mclaren",
+      "title": "Oscar Piastri",
+      "extract": "Oscar Jack Piastri is an Australian racing driver who competes in Formula One for McLaren. Piastri has won nine Formula One Grands Prix across four seasons.",
+      "url": "https://en.wikipedia.org/wiki/Oscar_Piastri",
+      "attribution": "Wikipedia · Oscar Piastri",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e5/2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29_%28cropped%29.jpg/330px-2026_Chinese_GP_-_Oscar_Piastri_%28cropped%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Oscar Piastri"
+    },
+    {
+      "driverId": "max-verstappen",
+      "teamId": "red-bull",
+      "title": "Max Verstappen",
+      "extract": "Max Emilian Verstappen is a Dutch and Belgian racing driver who competes under the Dutch flag in Formula One for Red Bull Racing. Verstappen has won four Formula One World Drivers' Championship titles, which he won consecutively from 2021 to 2024 with Red Bull, and has won 71 Grands Prix across 12 seasons.",
+      "url": "https://en.wikipedia.org/wiki/Max_Verstappen",
+      "attribution": "Wikipedia · Max Verstappen",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg/330px-2024-08-25_Motorsport%2C_Formel_1%2C_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_%28medium_crop%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Max Verstappen"
+    },
+    {
+      "driverId": "isack-hadjar",
+      "teamId": "red-bull",
+      "title": "Isack Hadjar",
+      "extract": "Isack Alexandre Hadjar is a French and Algerian racing driver who competes under the French flag in Formula One for Red Bull Racing.",
+      "url": "https://en.wikipedia.org/wiki/Isack_Hadjar",
+      "attribution": "Wikipedia · Isack Hadjar",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8753%29_%28cropped%29.jpg/330px-Isack_Hadjar_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8753%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Isack Hadjar"
+    },
+    {
+      "driverId": "liam-lawson",
+      "teamId": "racing-bulls",
+      "title": "Liam Lawson",
+      "extract": "Liam Jared Lawson is a New Zealand racing driver who competes in Formula One for Racing Bulls.",
+      "url": "https://en.wikipedia.org/wiki/Liam_Lawson",
+      "attribution": "Wikipedia · Liam Lawson",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7795%29.jpg/330px-Liam_Lawson_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7795%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Liam Lawson"
+    },
+    {
+      "driverId": "arvid-lindblad",
+      "teamId": "racing-bulls",
+      "title": "Arvid Lindblad",
+      "extract": "Arvid Anand Olof Lindblad is a British and Swedish racing driver who competes in Formula One for Racing Bulls under a British flag.",
+      "url": "https://en.wikipedia.org/wiki/Arvid_Lindblad",
+      "attribution": "Wikipedia · Arvid Lindblad",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0c/Arvid_Lindblad_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7869%29_%28cropped%29.jpg/330px-Arvid_Lindblad_at_the_Red_Bull_Fan_Zone_%E2%80%93_Crown_Riverwalk%2C_Melbourne_%28028A7869%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Arvid Lindblad"
+    },
+    {
+      "driverId": "pierre-gasly",
+      "teamId": "alpine",
+      "title": "Pierre Gasly",
+      "extract": "Pierre Jean-Jacques Gasly is a French racing driver who competes in Formula One for Alpine. Gasly won the 2020 Italian Grand Prix with AlphaTauri.",
+      "url": "https://en.wikipedia.org/wiki/Pierre_Gasly",
+      "attribution": "Wikipedia · Pierre Gasly",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/2022_French_Grand_Prix_%2852279065728%29_%28midcrop%29.png/330px-2022_French_Grand_Prix_%2852279065728%29_%28midcrop%29.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Pierre Gasly"
+    },
+    {
+      "driverId": "franco-colapinto",
+      "teamId": "alpine",
+      "title": "Franco Colapinto",
+      "extract": "Franco Alejandro Colapinto is an Argentine racing driver who competes in Formula One for Alpine.",
+      "url": "https://en.wikipedia.org/wiki/Franco_Colapinto",
+      "attribution": "Wikipedia · Franco Colapinto",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg/330px-Franco_Colapinto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8698%29_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Franco Colapinto"
+    },
+    {
+      "driverId": "oliver-bearman",
+      "teamId": "haas",
+      "title": "Oliver Bearman",
+      "extract": "Oliver James Bearman is a British racing driver who competes in Formula One for Haas.",
+      "url": "https://en.wikipedia.org/wiki/Oliver_Bearman",
+      "attribution": "Wikipedia · Oliver Bearman",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9a/2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_%28cropped%29.jpg/330px-2025_Japan_GP_-_Haas_-_Oliver_Bearman_-_Thursday_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Oliver Bearman"
+    },
+    {
+      "driverId": "esteban-ocon",
+      "teamId": "haas",
+      "title": "Esteban Ocon",
+      "extract": "Esteban José Jean-Pierre Ocon-Khelfane is a French racing driver who competes in Formula One for Haas. Ocon won the 2021 Hungarian Grand Prix with Alpine.",
+      "url": "https://en.wikipedia.org/wiki/Esteban_Ocon",
+      "attribution": "Wikipedia · Esteban Ocon",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Esteban_Ocon_2024_Suzuka_%28cropped%29.jpg/330px-Esteban_Ocon_2024_Suzuka_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Esteban Ocon"
+    },
+    {
+      "driverId": "gabriel-bortoleto",
+      "teamId": "audi",
+      "title": "Gabriel Bortoleto",
+      "extract": "Gabriel Lourenzo \"Gabi\" Bortoleto Oliveira is a Brazilian racing driver who competes in Formula One for Audi.",
+      "url": "https://en.wikipedia.org/wiki/Gabriel_Bortoleto",
+      "attribution": "Wikipedia · Gabriel Bortoleto",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8581%29_cropped.jpg/330px-Gabriel_Bortoleto_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8581%29_cropped.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Gabriel Bortoleto"
+    },
+    {
+      "driverId": "nico-hulkenberg",
+      "teamId": "audi",
+      "title": "Nico Hülkenberg",
+      "extract": "Nicolas Hülkenberg is a German racing driver who competes in Formula One for Audi. In endurance racing, Hülkenberg won the 24 Hours of Le Mans in 2015 with Porsche.",
+      "url": "https://en.wikipedia.org/wiki/Nico_H%C3%BClkenberg",
+      "attribution": "Wikipedia · Nico Hülkenberg",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/2019_Formula_One_tests_Barcelona%2C_Hulkenberg_%2840287128313%29.jpg/330px-2019_Formula_One_tests_Barcelona%2C_Hulkenberg_%2840287128313%29.jpg",
+      "sourceTitle": "Nico Hülkenberg"
+    },
+    {
+      "driverId": "carlos-sainz-jr",
+      "teamId": "williams",
+      "title": "Carlos Sainz Jr.",
+      "extract": "Carlos Sainz Vázquez de Castro is a Spanish racing driver who competes in Formula One for Williams. Sainz has won four Formula One Grands Prix across 12 seasons.",
+      "url": "https://en.wikipedia.org/wiki/Carlos_Sainz_Jr.",
+      "attribution": "Wikipedia · Carlos Sainz Jr.",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Formula1Gabelhofen2022_%2804%29_%28cropped2%29.jpg/330px-Formula1Gabelhofen2022_%2804%29_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Carlos Sainz Jr."
+    },
+    {
+      "driverId": "alexander-albon",
+      "teamId": "williams",
+      "title": "Alex Albon",
+      "extract": "Alexander Philippe Albon Ansusinha is a Thai and British racing driver who competes under the Thai flag in Formula One for Williams.",
+      "url": "https://en.wikipedia.org/wiki/Alex_Albon",
+      "attribution": "Wikipedia · Alex Albon",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4a/Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8626%29_%28cropped%29.jpg/330px-Alex_Albon_at_the_Melbourne_Walk_during_the_2026_Australian_Grand_Prix_%28028A8626%29_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Alexander Albon"
+    },
+    {
+      "driverId": "fernando-alonso",
+      "teamId": "aston-martin",
+      "title": "Fernando Alonso",
+      "extract": "Fernando Alonso Díaz is a Spanish racing driver who competes in Formula One for Aston Martin. Alonso has won two Formula One World Drivers' Championship titles, which he won in 2005 and 2006 with Renault, and has won 32 Grands Prix across 23 seasons. In endurance racing, Alonso won the 2018-19 FIA World Endurance Championship and is a two-time winner of the 24 Hours of Le Mans with Toyota as well as a winner of the 24 Hours of Daytona in 2019 with WTR. He is the only driver to have won both the Formula One World Drivers' Championship and the World Sportscar/World Endurance Drivers' Championship.",
+      "url": "https://en.wikipedia.org/wiki/Fernando_Alonso",
+      "attribution": "Wikipedia · Fernando Alonso",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Alonso-68_%2824710447098%29.jpg/330px-Alonso-68_%2824710447098%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Fernando Alonso"
+    },
+    {
+      "driverId": "lance-stroll",
+      "teamId": "aston-martin",
+      "title": "Lance Stroll",
+      "extract": "Lance Strulovitch, commonly known as Lance Stroll, is a Canadian racing driver who competes in Formula One for Aston Martin.",
+      "url": "https://en.wikipedia.org/wiki/Lance_Stroll",
+      "attribution": "Wikipedia · Lance Stroll",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4e/2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage_%28cropped%29.jpg/330px-2025_Japan_GP_-_Aston_Martin_-_Lance_Stroll_-_Fanzone_Stage_%28cropped%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Lance Stroll"
+    },
+    {
+      "driverId": "valtteri-bottas",
+      "teamId": "cadillac",
+      "title": "Valtteri Bottas",
+      "extract": "Valtteri Viktor Bottas is a Finnish racing driver who competes in Formula One for Cadillac. Bottas has twice finished runner-up in the World Drivers' Championship in 2019 and 2020 with Mercedes, and has won 10 Grands Prix across 13 seasons.",
+      "url": "https://en.wikipedia.org/wiki/Valtteri_Bottas",
+      "attribution": "Wikipedia · Valtteri Bottas",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Valtteri_Bottas_at_the_2026_Adelaide_Motorsport_Festival_%28028A7556%29.jpg/330px-Valtteri_Bottas_at_the_2026_Adelaide_Motorsport_Festival_%28028A7556%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Valtteri Bottas"
+    },
+    {
+      "driverId": "sergio-perez",
+      "teamId": "cadillac",
+      "title": "Sergio Pérez",
+      "extract": "Sergio Michel \"Checo\" Pérez Mendoza is a Mexican racing driver who competes in Formula One for Cadillac. Pérez was runner-up in the Formula One World Drivers' Championship in 2023 with Red Bull, and has won six Grands Prix across 15 seasons.",
+      "url": "https://en.wikipedia.org/wiki/Sergio_P%C3%A9rez",
+      "attribution": "Wikipedia · Sergio Pérez",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/2021_US_GP_driver_parade_%28cropped2%29.jpg/330px-2021_US_GP_driver_parade_%28cropped2%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "sourceTitle": "Sergio Pérez"
+    }
+  ]
+}

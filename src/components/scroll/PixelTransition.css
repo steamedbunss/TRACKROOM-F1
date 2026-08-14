@@ -1,0 +1,62 @@
+/* The card clips all transition layers inside its rounded team-colored frame. */
+.pixelated-image-card {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  overflow: hidden;
+  border: 1px solid currentColor;
+  border-radius: 18px;
+  background: #101316;
+  color: var(--team-color, #ff3045);
+  isolation: isolate;
+  outline: none;
+}
+
+/* Give keyboard users a visible focus indicator around the card. */
+.pixelated-image-card:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+/* Stack both images and the temporary pixel layer over the same area. */
+.pixelated-image-card__default,
+.pixelated-image-card__active,
+.pixelated-image-card__pixels {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Prevent either image layer from escaping the rounded card boundary. */
+.pixelated-image-card__default,
+/* Keep the active image hidden until the transition starts. */
+.pixelated-image-card__active {
+  overflow: hidden;
+}
+
+.pixelated-image-card__active {
+  z-index: 2;
+  display: none;
+}
+
+/* Place animated pixels above both image layers without blocking input. */
+.pixelated-image-card__pixels {
+  z-index: 3;
+  pointer-events: none;
+}
+
+/* Individual pixels begin hidden and are positioned by the component. */
+.pixelated-image-card__pixel {
+  position: absolute;
+  display: none;
+}
+
+/* Make source images fill the card without changing their proportions. */
+.pixelated-image-card img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}

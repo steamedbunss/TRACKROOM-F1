@@ -1,0 +1,107 @@
+{
+  "generatedAt": "2026-08-09T07:45:45.571Z",
+  "years": [
+    {
+      "year": 2026,
+      "raceCount": 11,
+      "circuitIds": [
+        "australia",
+        "china",
+        "japan",
+        "miami",
+        "canada",
+        "monaco",
+        "barcelona-catalunya",
+        "austria",
+        "great-britain",
+        "belgium",
+        "hungary"
+      ]
+    },
+    {
+      "year": 2025,
+      "raceCount": 23,
+      "circuitIds": [
+        "australia",
+        "china",
+        "japan",
+        "jeddah",
+        "miami",
+        "imola",
+        "monaco",
+        "barcelona-catalunya",
+        "canada",
+        "austria",
+        "great-britain",
+        "belgium",
+        "hungary",
+        "netherlands",
+        "italy",
+        "azerbaijan",
+        "singapore",
+        "united-states",
+        "mexico",
+        "sao-paulo",
+        "las-vegas",
+        "qatar",
+        "abu-dhabi"
+      ]
+    },
+    {
+      "year": 2024,
+      "raceCount": 23,
+      "circuitIds": [
+        "jeddah",
+        "australia",
+        "japan",
+        "china",
+        "miami",
+        "imola",
+        "monaco",
+        "canada",
+        "barcelona-catalunya",
+        "austria",
+        "great-britain",
+        "hungary",
+        "belgium",
+        "netherlands",
+        "italy",
+        "azerbaijan",
+        "singapore",
+        "united-states",
+        "mexico",
+        "sao-paulo",
+        "las-vegas",
+        "qatar",
+        "abu-dhabi"
+      ]
+    },
+    {
+      "year": 2023,
+      "raceCount": 21,
+      "circuitIds": [
+        "jeddah",
+        "australia",
+        "azerbaijan",
+        "miami",
+        "monaco",
+        "barcelona-catalunya",
+        "canada",
+        "austria",
+        "great-britain",
+        "hungary",
+        "belgium",
+        "netherlands",
+        "italy",
+        "singapore",
+        "japan",
+        "qatar",
+        "united-states",
+        "mexico",
+        "sao-paulo",
+        "las-vegas",
+        "abu-dhabi"
+      ]
+    }
+  ]
+}

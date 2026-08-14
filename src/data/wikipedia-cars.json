@@ -1,0 +1,116 @@
+{
+  "fetchedAt": "2026-08-08T22:09:46.987Z",
+  "wikipediaRequests": 33,
+  "cars": [
+    {
+      "teamId": "mercedes",
+      "title": "Mercedes W17",
+      "extract": "The Mercedes-AMG F1 W17 E Performance, commonly known as the Mercedes W17, is a Formula One racing car designed and built by the Mercedes-AMG Petronas F1 Team to compete in the 2026 Formula One World Championship. It is currently being driven by George Russell and Kimi Antonelli in their fifth and second seasons with the team, respectively. Antonelli achieved his maiden win with this car at the 2026 Chinese Grand Prix.",
+      "url": "https://en.wikipedia.org/wiki/Mercedes_W17",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/FIA_F1_Austria_2026_Nr._12_Antonelli_%283%29.jpg/330px-FIA_F1_Austria_2026_Nr._12_Antonelli_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Lukas Raich · CC BY-SA 4.0 · via Wikimedia Commons / Wikipedia",
+      "sourceTitle": "Mercedes W17"
+    },
+    {
+      "teamId": "ferrari",
+      "title": "Ferrari SF-26",
+      "extract": "The Ferrari SF-26, also known by its internal name Project 678, is a Formula One car constructed by Scuderia Ferrari to compete in the 2026 Formula One World Championship. It is currently being driven by Charles Leclerc and seven-time World Drivers' Champion Lewis Hamilton in their eighth and second season with Ferrari, respectively. As of the 2026 Hungarian Grand Prix, this car has achieved nine Grand Prix podiums, two Grand Prix victories, Two Grand Prix fastest laps and one sprint fastest lap.",
+      "url": "https://en.wikipedia.org/wiki/Ferrari_SF-26",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/FIA_F1_Austria_2026_Nr._44_Hamilton_%281%29.jpg/330px-FIA_F1_Austria_2026_Nr._44_Hamilton_%281%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Lukas Raich · CC BY-SA 4.0 · via Wikimedia Commons / Wikipedia",
+      "sourceTitle": "Ferrari SF-26"
+    },
+    {
+      "teamId": "mclaren",
+      "title": "McLaren MCL40",
+      "extract": "The McLaren MCL40 is a Formula One car constructed by McLaren and designed under the direction of Rob Marshall to compete in the 2026 Formula One World Championship. It is driven by reigning world champion Lando Norris and Oscar Piastri in their eighth and fourth seasons with the team respectively. As of the 2026 Hungarian Grand Prix, it has achieved one Grand Prix victory, one Grand Prix pole position, five Grand Prix podiums, two Grand Prix fastest laps, one sprint pole position, one sprint win, four sprint podiums and one sprint fastest lap.",
+      "url": "https://en.wikipedia.org/wiki/McLaren_MCL40",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/FIA_F1_Austria_2026_Nr._1_Norris_%283%29.jpg/330px-FIA_F1_Austria_2026_Nr._1_Norris_%283%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Lukas Raich · CC BY-SA 4.0 · via Wikimedia Commons / Wikipedia",
+      "sourceTitle": "McLaren MCL40"
+    },
+    {
+      "teamId": "red-bull",
+      "title": "Red Bull Racing RB22",
+      "extract": "The Red Bull Racing RB22 is a Formula One car which was designed and constructed by Red Bull Racing to compete in the 2026 Formula One World Championship. It is currently being driven by four-time World Champion Max Verstappen and Isack Hadjar, who made his debut with Red Bull following his debut in Racing Bulls the previous season. The RB22 is the first Red Bull Racing car to be powered by Ford power, marking the first time since the Milton Keynes team's stint as Jaguar that they were powered by a Ford engine. Technical Director Pierre Waché oversees the chassis development for the RB22 with Technical Director Ben Hodgkinson of Red Bull Ford Powertrains overseeing the engine development.",
+      "url": "https://en.wikipedia.org/wiki/Red_Bull_Racing_RB22",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/FIA_F1_Austria_2026_Nr._3_Verstappen_%283%29.jpg/330px-FIA_F1_Austria_2026_Nr._3_Verstappen_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Lukas Raich · CC BY-SA 4.0 · via Wikimedia Commons / Wikipedia",
+      "sourceTitle": "Red Bull Racing RB22"
+    },
+    {
+      "teamId": "racing-bulls",
+      "title": "Racing Bulls VCARB 03",
+      "extract": "The Racing Bulls VCARB 03 is a Formula One car designed and constructed by Racing Bulls to compete in the 2026 Formula One World Championship. It is being driven by Liam Lawson and Arvid Lindblad, the latter in his first Formula One season.",
+      "url": "https://en.wikipedia.org/wiki/Racing_Bulls_VCARB_03",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/FIA_F1_Austria_2026_Nr._41_Lindblad_%283%29.jpg/330px-FIA_F1_Austria_2026_Nr._41_Lindblad_%283%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Lukas Raich · CC BY-SA 4.0 · via Wikimedia Commons / Wikipedia",
+      "sourceTitle": "Racing Bulls VCARB 03"
+    },
+    {
+      "teamId": "alpine",
+      "title": "Alpine A526",
+      "extract": "The Alpine A526 is a Formula One car constructed by Alpine F1 Team to compete in the 2026 Formula One World Championship. It is the sixth Formula One car entered by Alpine since rebranding from Renault, and the first car constructed by Team Enstone since the Lotus E23 Hybrid (2015) to be powered with Mercedes power. It is currently being driven by Pierre Gasly, who is on his fourth season with the team, and Franco Colapinto, who begins his second season with the team after replacing former Alpine driver Jack Doohan for the rest of the season - a change first implemented at the 2025 Emilia Romagna Grand Prix.",
+      "url": "https://en.wikipedia.org/wiki/Alpine_A526",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/90/FIA_F1_Austria_2026_Nr._10_Gasly_%283%29.jpg/330px-FIA_F1_Austria_2026_Nr._10_Gasly_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Lukas Raich · CC BY-SA 4.0 · via Wikimedia Commons / Wikipedia",
+      "sourceTitle": "Alpine A526"
+    },
+    {
+      "teamId": "haas",
+      "title": "Haas VF-26",
+      "extract": "The Haas VF-26 is a Formula One racing car designed and constructed by the Haas F1 Team to compete in the 2026 Formula One World Championship. It is currently being driven by Esteban Ocon and Oliver Bearman, both of whom are going into their second season with the team.",
+      "url": "https://en.wikipedia.org/wiki/Haas_VF-26",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/FIA_F1_Austria_2026_Nr._31_Ocon_%283%29.jpg/330px-FIA_F1_Austria_2026_Nr._31_Ocon_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Lukas Raich · CC BY-SA 4.0 · via Wikimedia Commons / Wikipedia",
+      "sourceTitle": "Haas VF-26"
+    },
+    {
+      "teamId": "audi",
+      "title": "Audi R26",
+      "extract": "The Audi R26 is a Formula One car that was designed and constructed by Audi to compete in the 2026 Formula One World Championship. It is currently being driven by Nico Hülkenberg and Gabriel Bortoleto, both drivers continuing their contracts from when the team was named Sauber.",
+      "url": "https://en.wikipedia.org/wiki/Audi_R26",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/FIA_F1_Austria_2026_Nr._27_H%C3%BClkenberg_%283%29.jpg/330px-FIA_F1_Austria_2026_Nr._27_H%C3%BClkenberg_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Lukas Raich · CC BY-SA 4.0 · via Wikimedia Commons / Wikipedia",
+      "sourceTitle": "Audi R26"
+    },
+    {
+      "teamId": "williams",
+      "title": "Williams FW48",
+      "extract": "The Atlassian Williams FW48 is a Formula One racing car designed and constructed by Atlassian Williams F1 Team to compete in the 2026 Formula One World Championship. The car is currently being driven by Alexander Albon and Carlos Sainz Jr., both in their fifth and second seasons with the team respectively.",
+      "url": "https://en.wikipedia.org/wiki/Williams_FW48",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/FIA_F1_Austria_2026_Nr._23_Albon_%283%29.jpg/330px-FIA_F1_Austria_2026_Nr._23_Albon_%283%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Lukas Raich · CC BY-SA 4.0 · via Wikimedia Commons / Wikipedia",
+      "sourceTitle": "Williams FW48"
+    },
+    {
+      "teamId": "aston-martin",
+      "title": "Aston Martin AMR26",
+      "extract": "The Aston Martin AMR26 is a Formula One car designed and developed by Aston Martin to compete in the 2026 Formula One World Championship. It is the sixth Formula One car entered by Aston Martin since rejoining the sport in 2021 and their first designed by Adrian Newey. It is currently being driven by two-time world champion Fernando Alonso and teammate Lance Stroll, in their fourth and sixth season with Aston Martin, respectively.",
+      "url": "https://en.wikipedia.org/wiki/Aston_Martin_AMR26",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/FIA_F1_Austria_2026_Nr._14_Alonso_%283%29.jpg/330px-FIA_F1_Austria_2026_Nr._14_Alonso_%283%29.jpg",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Lukas Raich · CC BY-SA 4.0 · via Wikimedia Commons / Wikipedia",
+      "sourceTitle": "Aston Martin AMR26"
+    },
+    {
+      "teamId": "cadillac",
+      "title": "Cadillac MAC-26",
+      "extract": "The Cadillac MAC-26 is a Formula One car designed and constructed by the Cadillac Formula 1 Team to compete in the 2026 Formula One World Championship. It is driven by Sergio Pérez and Valtteri Bottas, marking Cadillac's debut season in Formula One. The car made its competitive debut at the 2026 Australian Grand Prix on March 8, 2026.",
+      "url": "https://en.wikipedia.org/wiki/Cadillac_MAC-26",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/FIA_F1_Austria_2026_Nr._11_Perez_%283%29.jpg/330px-FIA_F1_Austria_2026_Nr._11_Perez_%283%29.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail",
+      "license": "CC BY-SA 4.0",
+      "attribution": "Lukas Raich · CC BY-SA 4.0 · via Wikimedia Commons / Wikipedia",
+      "sourceTitle": "Cadillac CA01"
+    }
+  ]
+}

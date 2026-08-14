@@ -1,0 +1,95 @@
+{
+  "year": 2026,
+  "generatedAt": "2026-08-09T20:21:56.223Z",
+  "raceCount": 11,
+  "races": [
+    {
+      "circuitId": "australia",
+      "path": "/data/fastest/2026/australia.json",
+      "meetingName": "Australian Grand Prix",
+      "dateStart": "2026-03-06T01:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "china",
+      "path": "/data/fastest/2026/china.json",
+      "meetingName": "Chinese Grand Prix",
+      "dateStart": "2026-03-13T03:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "japan",
+      "path": "/data/fastest/2026/japan.json",
+      "meetingName": "Japanese Grand Prix",
+      "dateStart": "2026-03-27T02:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "miami",
+      "path": "/data/fastest/2026/miami.json",
+      "meetingName": "Miami Grand Prix",
+      "dateStart": "2026-05-01T16:00:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "canada",
+      "path": "/data/fastest/2026/canada.json",
+      "meetingName": "Canadian Grand Prix",
+      "dateStart": "2026-05-22T16:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "monaco",
+      "path": "/data/fastest/2026/monaco.json",
+      "meetingName": "Monaco Grand Prix",
+      "dateStart": "2026-06-05T11:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "barcelona-catalunya",
+      "path": "/data/fastest/2026/barcelona-catalunya.json",
+      "meetingName": "Barcelona Grand Prix",
+      "dateStart": "2026-06-12T11:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "austria",
+      "path": "/data/fastest/2026/austria.json",
+      "meetingName": "Austrian Grand Prix",
+      "dateStart": "2026-06-26T11:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "great-britain",
+      "path": "/data/fastest/2026/great-britain.json",
+      "meetingName": "British Grand Prix",
+      "dateStart": "2026-07-03T11:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "belgium",
+      "path": "/data/fastest/2026/belgium.json",
+      "meetingName": "Belgian Grand Prix",
+      "dateStart": "2026-07-17T11:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    },
+    {
+      "circuitId": "hungary",
+      "path": "/data/fastest/2026/hungary.json",
+      "meetingName": "Hungarian Grand Prix",
+      "dateStart": "2026-07-24T11:30:00+00:00",
+      "hasQualifying": true,
+      "hasRace": true
+    }
+  ]
+}

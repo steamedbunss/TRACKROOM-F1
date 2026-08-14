@@ -1,0 +1,2 @@
+/api/openf1/*  https://api.openf1.org/:splat  200
+/*    /index.html   200

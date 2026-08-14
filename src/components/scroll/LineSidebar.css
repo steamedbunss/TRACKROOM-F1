@@ -1,0 +1,34 @@
+/* Define the sidebar's customizable colors, dimensions, and motion values. */
+.line-sidebar {
+  --accent-color: #a855f7;
+  --text-color: #c4c4c4;
+  --marker-color: #6c6c6c;
+  --marker-length: 60px;
+  --marker-gap: 0px;
+  --tick-scale: .5;
+  --max-shift: 30px;
+  --item-gap: 20px;
+  --font-size: 1.1rem;
+  --smoothing: 100ms;
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+}
+/* Reserve horizontal room for the marker lines when they are enabled. */
+.line-sidebar--markers { padding-left: calc(var(--marker-length) + var(--marker-gap)); }
+/* Arrange sidebar choices vertically with the configured spacing. */
+.line-sidebar__list { display: flex; flex-direction: column; gap: var(--item-gap); margin: 0; padding: 1rem 0; list-style: none; }
+/* Each item acts as the positioning parent for its marker and hit area. */
+.line-sidebar__item { position: relative; cursor: pointer; }
+/* Expand the pointer target beyond the visible text for easier selection. */
+.line-sidebar__item::before { position: absolute; inset: -6px -48px; content: ""; }
+/* Shift and recolor labels according to their calculated proximity effect. */
+.line-sidebar__label { position: relative; display: inline-flex; align-items: baseline; color: color-mix(in srgb, var(--accent-color) calc(var(--effect, 0) * 100%), var(--text-color)); font-size: var(--font-size); line-height: 1.2; transform: translateX(calc(var(--effect, 0) * var(--max-shift))); }
+/* Display the optional item number in a compact monospaced style. */
+.line-sidebar__index { margin-right: .6rem; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: .85em; opacity: calc(.55 + var(--effect, 0) * .45); }
+/* Draw and scale the main line that points toward each sidebar label. */
+.line-sidebar__marker { position: absolute; top: 50%; left: calc(-1 * var(--marker-length) - var(--marker-gap)); width: var(--marker-length); height: 1px; background-color: color-mix(in srgb, var(--accent-color) calc(var(--effect, 0) * 100%), var(--marker-color)); transform: translateY(-50%) scaleX(calc(.7 + var(--effect, 0) * .5)); transform-origin: left center; }
+/* Add a shorter tick between neighboring marker lines. */
+.line-sidebar--markers .line-sidebar__item:not(:last-child)::after { position: absolute; top: calc(100% + var(--item-gap) / 2); left: calc(-1 * var(--marker-length) - var(--marker-gap)); width: calc(var(--marker-length) * var(--tick-scale)); height: 1px; background-color: var(--marker-color); content: ""; opacity: .5; transform: translateY(-50%); }
+/* Optionally scale the intermediate tick with the active proximity effect. */
+.line-sidebar--scale-tick .line-sidebar__item:not(:last-child)::after { transform: translateY(-50%) scaleX(calc(.7 + var(--effect, 0) * .6)); transform-origin: left center; }

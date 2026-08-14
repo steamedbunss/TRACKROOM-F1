@@ -1,0 +1,95 @@
+{
+  "year": 2026,
+  "generatedAt": "2026-08-09T07:05:58.232Z",
+  "raceCount": 11,
+  "races": [
+    {
+      "circuitId": "australia",
+      "path": "/data/laps/2026/australia-race.json",
+      "meetingName": "Australian Grand Prix",
+      "dateStart": "2026-03-06T01:30:00+00:00",
+      "lapCount": 57,
+      "driverCount": 22
+    },
+    {
+      "circuitId": "china",
+      "path": "/data/laps/2026/china-race.json",
+      "meetingName": "Chinese Grand Prix",
+      "dateStart": "2026-03-13T03:30:00+00:00",
+      "lapCount": 56,
+      "driverCount": 22
+    },
+    {
+      "circuitId": "japan",
+      "path": "/data/laps/2026/japan-race.json",
+      "meetingName": "Japanese Grand Prix",
+      "dateStart": "2026-03-27T02:30:00+00:00",
+      "lapCount": 53,
+      "driverCount": 22
+    },
+    {
+      "circuitId": "miami",
+      "path": "/data/laps/2026/miami-race.json",
+      "meetingName": "Miami Grand Prix",
+      "dateStart": "2026-05-01T16:00:00+00:00",
+      "lapCount": 57,
+      "driverCount": 22
+    },
+    {
+      "circuitId": "canada",
+      "path": "/data/laps/2026/canada-race.json",
+      "meetingName": "Canadian Grand Prix",
+      "dateStart": "2026-05-22T16:30:00+00:00",
+      "lapCount": 68,
+      "driverCount": 22
+    },
+    {
+      "circuitId": "monaco",
+      "path": "/data/laps/2026/monaco-race.json",
+      "meetingName": "Monaco Grand Prix",
+      "dateStart": "2026-06-05T11:30:00+00:00",
+      "lapCount": 78,
+      "driverCount": 22
+    },
+    {
+      "circuitId": "barcelona-catalunya",
+      "path": "/data/laps/2026/barcelona-catalunya-race.json",
+      "meetingName": "Barcelona Grand Prix",
+      "dateStart": "2026-06-12T11:30:00+00:00",
+      "lapCount": 66,
+      "driverCount": 22
+    },
+    {
+      "circuitId": "austria",
+      "path": "/data/laps/2026/austria-race.json",
+      "meetingName": "Austrian Grand Prix",
+      "dateStart": "2026-06-26T11:30:00+00:00",
+      "lapCount": 71,
+      "driverCount": 22
+    },
+    {
+      "circuitId": "great-britain",
+      "path": "/data/laps/2026/great-britain-race.json",
+      "meetingName": "British Grand Prix",
+      "dateStart": "2026-07-03T11:30:00+00:00",
+      "lapCount": 52,
+      "driverCount": 22
+    },
+    {
+      "circuitId": "belgium",
+      "path": "/data/laps/2026/belgium-race.json",
+      "meetingName": "Belgian Grand Prix",
+      "dateStart": "2026-07-17T11:30:00+00:00",
+      "lapCount": 44,
+      "driverCount": 22
+    },
+    {
+      "circuitId": "hungary",
+      "path": "/data/laps/2026/hungary-race.json",
+      "meetingName": "Hungarian Grand Prix",
+      "dateStart": "2026-07-24T11:30:00+00:00",
+      "lapCount": 70,
+      "driverCount": 22
+    }
+  ]
+}

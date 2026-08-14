@@ -1,0 +1,191 @@
+{
+  "year": 2024,
+  "generatedAt": "2026-08-09T07:43:31.360Z",
+  "raceCount": 23,
+  "races": [
+    {
+      "circuitId": "jeddah",
+      "path": "/data/laps/2024/jeddah-race.json",
+      "meetingName": "Saudi Arabian Grand Prix",
+      "dateStart": "2024-03-07T13:30:00+00:00",
+      "lapCount": 50,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "australia",
+      "path": "/data/laps/2024/australia-race.json",
+      "meetingName": "Australian Grand Prix",
+      "dateStart": "2024-03-22T01:30:00+00:00",
+      "lapCount": 58,
+      "driverCount": 19
+    },
+    {
+      "circuitId": "japan",
+      "path": "/data/laps/2024/japan-race.json",
+      "meetingName": "Japanese Grand Prix",
+      "dateStart": "2024-04-05T02:30:00+00:00",
+      "lapCount": 53,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "china",
+      "path": "/data/laps/2024/china-race.json",
+      "meetingName": "Chinese Grand Prix",
+      "dateStart": "2024-04-19T03:30:00+00:00",
+      "lapCount": 56,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "miami",
+      "path": "/data/laps/2024/miami-race.json",
+      "meetingName": "Miami Grand Prix",
+      "dateStart": "2024-05-03T16:30:00+00:00",
+      "lapCount": 57,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "imola",
+      "path": "/data/laps/2024/imola-race.json",
+      "meetingName": "Emilia Romagna Grand Prix",
+      "dateStart": "2024-05-17T11:30:00+00:00",
+      "lapCount": 63,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "monaco",
+      "path": "/data/laps/2024/monaco-race.json",
+      "meetingName": "Monaco Grand Prix",
+      "dateStart": "2024-05-24T11:30:00+00:00",
+      "lapCount": 78,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "canada",
+      "path": "/data/laps/2024/canada-race.json",
+      "meetingName": "Canadian Grand Prix",
+      "dateStart": "2024-06-07T17:30:00+00:00",
+      "lapCount": 70,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "barcelona-catalunya",
+      "path": "/data/laps/2024/barcelona-catalunya-race.json",
+      "meetingName": "Spanish Grand Prix",
+      "dateStart": "2024-06-21T11:30:00+00:00",
+      "lapCount": 66,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "austria",
+      "path": "/data/laps/2024/austria-race.json",
+      "meetingName": "Austrian Grand Prix",
+      "dateStart": "2024-06-28T10:30:00+00:00",
+      "lapCount": 71,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "great-britain",
+      "path": "/data/laps/2024/great-britain-race.json",
+      "meetingName": "British Grand Prix",
+      "dateStart": "2024-07-05T11:30:00+00:00",
+      "lapCount": 52,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "hungary",
+      "path": "/data/laps/2024/hungary-race.json",
+      "meetingName": "Hungarian Grand Prix",
+      "dateStart": "2024-07-19T11:30:00+00:00",
+      "lapCount": 70,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "belgium",
+      "path": "/data/laps/2024/belgium-race.json",
+      "meetingName": "Belgian Grand Prix",
+      "dateStart": "2024-07-26T11:30:00+00:00",
+      "lapCount": 44,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "netherlands",
+      "path": "/data/laps/2024/netherlands-race.json",
+      "meetingName": "Dutch Grand Prix",
+      "dateStart": "2024-08-23T10:30:00+00:00",
+      "lapCount": 72,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "italy",
+      "path": "/data/laps/2024/italy-race.json",
+      "meetingName": "Italian Grand Prix",
+      "dateStart": "2024-08-30T11:30:00+00:00",
+      "lapCount": 53,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "azerbaijan",
+      "path": "/data/laps/2024/azerbaijan-race.json",
+      "meetingName": "Azerbaijan Grand Prix",
+      "dateStart": "2024-09-13T09:30:00+00:00",
+      "lapCount": 51,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "singapore",
+      "path": "/data/laps/2024/singapore-race.json",
+      "meetingName": "Singapore Grand Prix",
+      "dateStart": "2024-09-20T09:30:00+00:00",
+      "lapCount": 62,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "united-states",
+      "path": "/data/laps/2024/united-states-race.json",
+      "meetingName": "United States Grand Prix",
+      "dateStart": "2024-10-18T17:30:00+00:00",
+      "lapCount": 56,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "mexico",
+      "path": "/data/laps/2024/mexico-race.json",
+      "meetingName": "Mexico City Grand Prix",
+      "dateStart": "2024-10-25T18:30:00+00:00",
+      "lapCount": 71,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "sao-paulo",
+      "path": "/data/laps/2024/sao-paulo-race.json",
+      "meetingName": "São Paulo Grand Prix",
+      "dateStart": "2024-11-01T14:30:00+00:00",
+      "lapCount": 69,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "las-vegas",
+      "path": "/data/laps/2024/las-vegas-race.json",
+      "meetingName": "Las Vegas Grand Prix",
+      "dateStart": "2024-11-22T02:30:00+00:00",
+      "lapCount": 50,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "qatar",
+      "path": "/data/laps/2024/qatar-race.json",
+      "meetingName": "Qatar Grand Prix",
+      "dateStart": "2024-11-29T13:30:00+00:00",
+      "lapCount": 57,
+      "driverCount": 20
+    },
+    {
+      "circuitId": "abu-dhabi",
+      "path": "/data/laps/2024/abu-dhabi-race.json",
+      "meetingName": "Abu Dhabi Grand Prix",
+      "dateStart": "2024-12-06T09:30:00+00:00",
+      "lapCount": 58,
+      "driverCount": 20
+    }
+  ]
+}
