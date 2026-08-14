@@ -2,6 +2,10 @@
 
 Trackroom is an interactive Formula One fan intelligence hub. Explore the current calendar and circuit telemetry, browse teams and cars, replay race data, and review complete championship standings from 1950 onward.
 
+## Live site
+
+[View Trackroom](https://trackroomf1.netlify.app/)
+
 ## Features
 
 - Interactive circuit maps and race context
@@ -87,11 +91,11 @@ Do not commit `node_modules`, `dist`, `.cache`, environment files, or local log 
 Create an empty GitHub repository, add it as a remote, and push the main branch:
 
 ```bash
-git remote add github https://github.com/YOUR-USERNAME/trackroom.git
+git remote add github https://github.com/steamedbunss/TRACKROOM-F1.git
 git push -u github main
 ```
 
-Replace `YOUR-USERNAME` with the GitHub account or organization that owns the repository. If the repository already uses GitHub as `origin`, push with `git push -u origin main` instead.
+Trackroom is hosted at [steamedbunss/TRACKROOM-F1](https://github.com/steamedbunss/TRACKROOM-F1). If the repository already uses GitHub as `origin`, push with `git push -u origin main` instead.
 
 ### 3. Import the repository into Netlify
 
